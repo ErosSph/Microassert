@@ -1,0 +1,1 @@
+"""Microassert research artifact."""
